@@ -1,0 +1,92 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Apr 27 21:46:23 2026
+# Process ID: 62576
+# Current directory: C:/Capstone/Modules_to_IP/Terminal_Display
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent69084 C:\Capstone\Modules_to_IP\Terminal_Display\TD.xpr
+# Log file: C:/Capstone/Modules_to_IP/Terminal_Display/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/Terminal_Display\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :30856 MB
+# Total Virtual     :98658 MB
+# Available Virtual :17491 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/Terminal_Display/TD.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/Fixed_Terminal_Display.bd}
+close [ open C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/new/terminal_cdc_fifo.v w ]
+add_files C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/new/terminal_cdc_fifo.v
+update_compile_order -fileset sources_1
+create_bd_cell -type module -reference terminal_cdc_fifo terminal_cdc_fifo_0
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_cursor_y]
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_cursor_x]
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_write_en]
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_write_y]
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_write_x]
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_character]
+delete_bd_objs [get_bd_nets Terminal_Control_AXI_0_colors]
+connect_bd_net [get_bd_ports pix_clkIn] [get_bd_pins terminal_cdc_fifo_0/pix_clk]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_cursor_y] [get_bd_pins TC_AXI/cursor_y]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_cursor_x] [get_bd_pins TC_AXI/cursor_x]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_write_en] [get_bd_pins TC_AXI/write_en]
+set_property location {2 511 489} [get_bd_cells VGA_Wrapper_0]
+set_property location {2 511 199} [get_bd_cells terminal_cdc_fifo_0]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_write_y] [get_bd_pins TC_AXI/write_y]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_write_x] [get_bd_pins TC_AXI/write_x]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_character] [get_bd_pins TC_AXI/character]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/axi_colors] [get_bd_pins TC_AXI/colors]
+connect_bd_net [get_bd_ports terminal_controls_axi_aclk_0] [get_bd_pins terminal_cdc_fifo_0/axi_clk]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_cursor_y] [get_bd_pins TC/cursor_y]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_cursor_x] [get_bd_pins TC/cursor_x]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_write_en] [get_bd_pins TC/write_en]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_write_y] [get_bd_pins TC/write_y]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_write_x] [get_bd_pins TC/write_x]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_character] [get_bd_pins TC/character_input]
+connect_bd_net [get_bd_pins terminal_cdc_fifo_0/pix_colors] [get_bd_pins TC/colors]
+report_ip_status -name ip_status 
+update_module_reference [get_ips  Fixed_Terminal_Display_terminal_cdc_fifo_0_0]
+update_compile_order -fileset sources_1
+report_ip_status -name ip_status 
+connect_bd_net [get_bd_ports rst] [get_bd_pins terminal_cdc_fifo_0/rst]
+ipx::edit_ip_in_project -upgrade true -name Terminal_Control_AXI_v1_0_project -directory C:/Capstone/Modules_to_IP/Terminal_Display/TD.tmp/Terminal_Control_AXI_v1_0_project c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0/component.xml
+update_compile_order -fileset sources_1
+close_project
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/Terminal_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false
+ipx::unload_core c:/Capstone/Aconitum_ip_repo/Terminal_Controller/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory C:/Capstone/Aconitum_ip_repo/Terminal_Controller c:/Capstone/Aconitum_ip_repo/Terminal_Controller/component.xml
+current_project TD
+current_project tmp_edit_project
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+ipx::add_bus_interface TERMINAL_CONTROLS_AXI_ACLK_0 [ipx::current_core]
+set_property abstraction_type_vlnv xilinx.com:signal:clock_rtl:1.0 [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property bus_type_vlnv xilinx.com:signal:clock:1.0 [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_bus_parameter FREQ_HZ [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_port_map CLK [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property physical_name terminal_controls_axi_aclk_0 [ipx::get_port_maps CLK -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+ipx::add_bus_parameter ASSOCIATED_BUSIF [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_bus_parameter ASSOCIATED_RESET [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property value TC_AXI [ipx::get_bus_parameters ASSOCIATED_BUSIF -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+set_property value terminal_controls_axi_aresetn_0 [ipx::get_bus_parameters ASSOCIATED_RESET -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+ipx::associate_bus_interfaces -busif TC_AXI -clock TERMINAL_CONTROLS_AXI_ACLK_0 [ipx::current_core]
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+set_property  ip_repo_paths  {c:/Capstone/Aconitum_ip_repo/Terminal_Controller c:/Capstone/Modules_to_IP/ip_repo c:/Capstone/Modules_to_IP/FTD/ip_repo} [current_project]
+update_ip_catalog

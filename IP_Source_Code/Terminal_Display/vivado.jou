@@ -1,0 +1,118 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun May  3 19:25:30 2026
+# Process ID: 74940
+# Current directory: C:/Capstone/Modules_to_IP/Terminal_Display
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent62372 C:\Capstone\Modules_to_IP\Terminal_Display\TD.xpr
+# Log file: C:/Capstone/Modules_to_IP/Terminal_Display/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/Terminal_Display\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :21301 MB
+# Total Virtual     :89103 MB
+# Available Virtual :25350 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/Terminal_Display/TD.xpr
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/new/terminal_cdc_fifo.v] -no_script -reset -force -quiet
+remove_files  C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/new/terminal_cdc_fifo.v
+remove_files  C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/new/terminal_cdc_fifo.v
+file delete -force C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/new/terminal_cdc_fifo.v
+open_bd_design {C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/Fixed_Terminal_Display.bd}
+export_ip_user_files -of_objects  [get_files C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/ip/pix_clock_generator/pix_clock_generator.xci] -no_script -reset -force -quiet
+remove_files  -fileset pix_clock_generator C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/ip/pix_clock_generator/pix_clock_generator.xci
+file delete -force C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/ip/pix_clock_generator
+file delete -force c:/Capstone/Modules_to_IP/Terminal_Display/TD.gen/sources_1/ip/pix_clock_generator
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+set_property  ip_repo_paths  {c:/Capstone/Aconitum_ip_repo/Terminal_Controller c:/Capstone/Modules_to_IP/ip_repo} [current_project]
+update_ip_catalog
+set_property  ip_repo_paths  c:/Capstone/Modules_to_IP/ip_repo [current_project]
+update_ip_catalog
+set_property  ip_repo_paths  {c:/Capstone/Modules_to_IP/ip_repo C:/Capstone/Modules_to_IP/Terminal_Display/ip_repo} [current_project]
+update_ip_catalog
+report_ip_status -name ip_status 
+upgrade_ip [get_ips  {Fixed_Terminal_Display_Terminal_Control_AXI_0_1 Fixed_Terminal_Display_hdmi_tx_0_0}] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips {Fixed_Terminal_Display_Terminal_Control_AXI_0_1 Fixed_Terminal_Display_hdmi_tx_0_0}] -no_script -sync -force -quiet
+validate_bd_design
+report_ip_status -name ip_status 
+save_bd_design
+ipx::package_project -root_dir {C:/Capstone/Aconitum_ip_repo/Terminal Display} -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -archive_source_project true
+ipx::unload_core {c:/Capstone/Aconitum_ip_repo/Terminal Display/component.xml}
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory {C:/Capstone/Aconitum_ip_repo/Terminal\ Display} {c:/Capstone/Aconitum_ip_repo/Terminal Display/component.xml}
+update_compile_order -fileset sources_1
+ipx::remove_bus_interface HDMI_TX_tmds_clk_n [ipx::current_core]
+ipx::remove_bus_interface HDMI_TX_tmds_clk_p [ipx::current_core]
+ipx::add_bus_parameter FREQ_HZ [ipx::get_bus_interfaces pix5_clkIn -of_objects [ipx::current_core]]
+ipx::add_bus_parameter FREQ_HZ [ipx::get_bus_interfaces pix_clkIn -of_objects [ipx::current_core]]
+ipx::create_abstraction_definition xilinx.com user HDMI_rtl 1.0
+ipx::create_bus_definition xilinx.com user HDMI 1.0
+set_property xml_file_name C:/Capstone/Modules_to_IP/Terminal_Display/../ip_repo/HDMI_rtl.xml [ipx::current_busabs]
+set_property xml_file_name C:/Capstone/Modules_to_IP/Terminal_Display/../ip_repo/HDMI.xml [ipx::current_busdef]
+set_property bus_type_vlnv xilinx.com:user:HDMI:1.0 [ipx::current_busabs]
+ipx::save_abstraction_definition [ipx::current_busabs]
+ipx::save_bus_definition [ipx::current_busdef]
+ipx::add_bus_abstraction_port HDMI_TX_tmds_clk_n [ipx::current_busabs]
+ipx::add_bus_abstraction_port HDMI_TX_tmds_clk_p [ipx::current_busabs]
+ipx::add_bus_abstraction_port HDMI_TX_tmds_data_n [ipx::current_busabs]
+ipx::add_bus_abstraction_port HDMI_TX_tmds_data_p [ipx::current_busabs]
+ipx::save_bus_definition [ipx::current_busdef]
+ipx::save_abstraction_definition [ipx::current_busabs]
+update_ip_catalog -rebuild
+update_ip_catalog -rebuild -repo_path c:/Capstone/Modules_to_IP/ip_repo
+set_property is_clock true [ipx::get_bus_abstraction_ports HDMI_TX_tmds_clk_n -of_objects [ipx::current_busabs]]
+set_property is_clock true [ipx::get_bus_abstraction_ports HDMI_TX_tmds_clk_p -of_objects [ipx::current_busabs]]
+set_property is_data true [ipx::get_bus_abstraction_ports HDMI_TX_tmds_data_n -of_objects [ipx::current_busabs]]
+set_property is_data true [ipx::get_bus_abstraction_ports HDMI_TX_tmds_data_p -of_objects [ipx::current_busabs]]
+ipx::save_bus_definition [ipx::current_busdef]
+set_property bus_type_vlnv xilinx.com:user:HDMI:1.0 [ipx::current_busabs]
+ipx::save_abstraction_definition [ipx::current_busabs]
+update_ip_catalog -rebuild -repo_path c:/Capstone/Modules_to_IP/ip_repo
+ipx::add_bus_interface hdmi [ipx::current_core]
+set_property abstraction_type_vlnv xilinx.com:user:HDMI_rtl:1.0 [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+set_property bus_type_vlnv xilinx.com:user:HDMI:1.0 [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+set_property interface_mode master [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+ipx::add_port_map HDMI_TX_tmds_clk_p [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+set_property physical_name HDMI_TX_tmds_clk_p [ipx::get_port_maps HDMI_TX_tmds_clk_p -of_objects [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]]
+ipx::add_port_map HDMI_TX_tmds_data_p [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+set_property physical_name HDMI_TX_tmds_data_p [ipx::get_port_maps HDMI_TX_tmds_data_p -of_objects [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]]
+ipx::add_port_map HDMI_TX_tmds_data_n [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+set_property physical_name HDMI_TX_tmds_data_n [ipx::get_port_maps HDMI_TX_tmds_data_n -of_objects [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]]
+ipx::add_port_map HDMI_TX_tmds_clk_n [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]
+set_property physical_name HDMI_TX_tmds_clk_n [ipx::get_port_maps HDMI_TX_tmds_clk_n -of_objects [ipx::get_bus_interfaces hdmi -of_objects [ipx::current_core]]]
+ipx::add_bus_interface TERMINAL_CONTROLS_AXI_ACLK_0 [ipx::current_core]
+set_property abstraction_type_vlnv xilinx.com:signal:clock_rtl:1.0 [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property bus_type_vlnv xilinx.com:signal:clock:1.0 [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_bus_parameter FREQ_HZ [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_port_map CLK [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property physical_name terminal_controls_axi_aclk_0 [ipx::get_port_maps CLK -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+ipx::remove_bus_parameter FREQ_HZ [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_bus_parameter ASSOCIATED_BUSIF [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_bus_parameter ASSOCIATED_RESET [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property value TC_AXI [ipx::get_bus_parameters ASSOCIATED_BUSIF -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+set_property value terminal_controls_axi_arestn_0 [ipx::get_bus_parameters ASSOCIATED_RESET -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+ipx::associate_bus_interfaces -busif TC_AXI -clock TERMINAL_CONTROLS_AXI_ACLK_0 [ipx::current_core]
+ipx::merge_project_changes files [ipx::current_core]
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core] -include
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+set_property  ip_repo_paths  {{c:/Capstone/Aconitum_ip_repo/Terminal Display} c:/Capstone/Modules_to_IP/ip_repo c:/Capstone/Modules_to_IP/Terminal_Display/ip_repo} [current_project]
+update_ip_catalog
+report_ip_status -name ip_status 
+set_property name VGA_Controller [get_bd_cells VGA_Wrapper_0]
+save_bd_design

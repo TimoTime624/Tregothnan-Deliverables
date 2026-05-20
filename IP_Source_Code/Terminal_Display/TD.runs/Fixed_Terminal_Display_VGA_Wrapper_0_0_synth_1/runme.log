@@ -1,0 +1,243 @@
+
+*** Running vivado
+    with args -log Fixed_Terminal_Display_VGA_Wrapper_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fixed_Terminal_Display_VGA_Wrapper_0_0.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Mon Apr 27 18:42:13 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Fixed_Terminal_Display_VGA_Wrapper_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 655.988 ; gain = 201.535
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Capstone/Aconitum_ip_repo/Fixed_Terminal_Display_Controller'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository 'c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/ip_repo/Terminal_Control_AXI_1_0'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+Command: synth_design -top Fixed_Terminal_Display_VGA_Wrapper_0_0 -part xc7s50csga324-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Device 21-9227] Part: xc7s50csga324-1 does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 26876
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1509.652 ; gain = 447.797
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display_VGA_Wrapper_0_0' [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_VGA_Wrapper_0_0/synth/Fixed_Terminal_Display_VGA_Wrapper_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'VGA_Wrapper' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Wrapper.v:23]
+INFO: [Synth 8-6157] synthesizing module 'VGA_Controller' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Controller.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Bin_Counter' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/Bin_Counter.v:23]
+	Parameter MAX_COUNT bound to: 800 - type: integer 
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Bin_Counter' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/Bin_Counter.v:23]
+WARNING: [Synth 8-689] width (11) of port connection 'val' does not match port width (10) of module 'Bin_Counter' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Controller.v:43]
+INFO: [Synth 8-6157] synthesizing module 'Bin_Counter__parameterized0' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/Bin_Counter.v:23]
+	Parameter MAX_COUNT bound to: 525 - type: integer 
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Bin_Counter__parameterized0' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/Bin_Counter.v:23]
+WARNING: [Synth 8-689] width (11) of port connection 'val' does not match port width (10) of module 'Bin_Counter__parameterized0' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Controller.v:54]
+INFO: [Synth 8-6155] done synthesizing module 'VGA_Controller' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Controller.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'VGA_Wrapper' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Wrapper.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display_VGA_Wrapper_0_0' (0#1) [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_VGA_Wrapper_0_0/synth/Fixed_Terminal_Display_VGA_Wrapper_0_0.v:53]
+WARNING: [Synth 8-3848] Net locked in module/entity VGA_Wrapper does not have driver. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/sources_1/new/VGA_Wrapper.v:26]
+WARNING: [Synth 8-7129] Port locked in module VGA_Wrapper is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1620.656 ; gain = 558.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1620.656 ; gain = 558.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1620.656 ; gain = 558.801
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1620.656 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_VGA_Wrapper_0_0/Fixed_Terminal_Display_VGA_Wrapper_0_0_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_VGA_Wrapper_0_0/Fixed_Terminal_Display_VGA_Wrapper_0_0_ooc.xdc] for cell 'inst'
+Parsing XDC File [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/Fixed_Terminal_Display_VGA_Wrapper_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/Fixed_Terminal_Display_VGA_Wrapper_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1697.367 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1698.195 ; gain = 0.828
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/Fixed_Terminal_Display_VGA_Wrapper_0_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port locked in module VGA_Wrapper is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT1 |     2|
+|2     |LUT2 |    23|
+|3     |LUT3 |     4|
+|4     |LUT4 |     6|
+|5     |LUT5 |    11|
+|6     |LUT6 |     9|
+|7     |FDRE |    20|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:21 . Memory (MB): peak = 1698.195 ; gain = 558.801
+Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1698.195 ; gain = 636.340
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1698.195 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1698.195 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ee0e1119
+INFO: [Common 17-83] Releasing license: Synthesis
+27 Infos, 8 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1698.195 ; gain = 1032.895
+INFO: [Coretcl 2-1174] Renamed 4 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1698.195 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/Fixed_Terminal_Display_VGA_Wrapper_0_0_synth_1/Fixed_Terminal_Display_VGA_Wrapper_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Fixed_Terminal_Display_VGA_Wrapper_0_0_utilization_synth.rpt -pb Fixed_Terminal_Display_VGA_Wrapper_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Apr 27 18:42:50 2026...

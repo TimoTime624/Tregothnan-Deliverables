@@ -1,0 +1,31 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-673,-283",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port Seven_Seg_AXI -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
+preplace port port-id_CLK_100MHZ -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace port port-id_axi_aclk -pg 1 -lvl 0 -x 0 -y 200 -defaultsOSRD
+preplace port port-id_axi_aresetn -pg 1 -lvl 0 -x 0 -y 220 -defaultsOSRD
+preplace portBus D0_AN -pg 1 -lvl 3 -x 540 -y 70 -defaultsOSRD
+preplace portBus D1_AN -pg 1 -lvl 3 -x 540 -y 90 -defaultsOSRD
+preplace portBus D0_SEG -pg 1 -lvl 3 -x 540 -y 110 -defaultsOSRD
+preplace portBus D1_SEG -pg 1 -lvl 3 -x 540 -y 130 -defaultsOSRD
+preplace inst SS_AXI_0 -pg 1 -lvl 2 -x 390 -y 100 -defaultsOSRD
+preplace inst Clk_Divider_0 -pg 1 -lvl 1 -x 130 -y 130 -defaultsOSRD
+preplace netloc axi_aclk_1 1 0 2 NJ 200 250
+preplace netloc axi_aresetn_1 1 0 2 NJ 220 260
+preplace netloc clk_0_1 1 0 2 20 70 240
+preplace netloc SS_AXI_0_D0_AN 1 2 1 N 70
+preplace netloc SS_AXI_0_D1_AN 1 2 1 N 90
+preplace netloc SS_AXI_0_D0_SEG 1 2 1 N 110
+preplace netloc SS_AXI_0_D1_SEG 1 2 1 N 130
+preplace netloc Clk_Divider_0_counter 1 1 1 240 100n
+preplace netloc Seven_Seg_AXI_1 1 0 2 NJ 60 N
+levelinfo -pg 1 0 130 390 540
+pagesize -pg 1 -db -bbox -sgen -160 -60 690 240
+"
+}
+0

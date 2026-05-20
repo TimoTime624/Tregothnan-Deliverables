@@ -1,0 +1,655 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Apr 27 19:26:24 2026
+# Process ID: 53876
+# Current directory: C:/Capstone/Modules_to_IP/Terminal_Display
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8920 C:\Capstone\Modules_to_IP\Terminal_Display\TD.xpr
+# Log file: C:/Capstone/Modules_to_IP/Terminal_Display/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/Terminal_Display\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :24320 MB
+# Total Virtual     :92122 MB
+# Available Virtual :16071 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/Terminal_Display/TD.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:07 . Memory (MB): peak = 1688.250 ; gain = 421.973
+update_compile_order -fileset sources_1
+open_bd_design {C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/Fixed_Terminal_Display.bd}
+Reading block design file <C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/Fixed_Terminal_Display.bd>...
+Adding component instance block -- xilinx.com:module_ref:VGA_Wrapper:1.0 - VGA_Wrapper_0
+Adding component instance block -- xilinx.com:module_ref:Terminal_Control:1.0 - TC
+Adding component instance block -- realdigital.org:realdigital:hdmi_tx:1.0 - hdmi_tx_0
+Adding component instance block -- xilinx.com:user:Terminal_Control_AXI:1.0 - TC_AXI
+Successfully read diagram <Fixed_Terminal_Display> from block design file <C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/Fixed_Terminal_Display.bd>
+ipx::edit_ip_in_project -upgrade true -name hdmi_tx_v1_0_project -directory C:/Capstone/Modules_to_IP/Terminal_Display/TD.tmp/hdmi_tx_v1_0_project c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+current_project TD
+current_project hdmi_tx_v1_0_project
+current_project TD
+current_project hdmi_tx_v1_0_project
+current_project TD
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+report_ip_status -name ip_status 
+update_module_reference [get_ips  Fixed_Terminal_Display_VGA_Wrapper_0_0]
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix5_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix5_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+Upgrading 'C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/Fixed_Terminal_Display.bd'
+INFO: [IP_Flow 19-3420] Updated Fixed_Terminal_Display_VGA_Wrapper_0_0 to use current project options
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'lockedIn'
+WARNING: [IP_Flow 19-3298] Detected external port differences while upgrading 'Fixed_Terminal_Display_VGA_Wrapper_0_0'. These changes may impact your design.
+CRITICAL WARNING: [Coretcl 2-1280] The upgrade of 'Fixed_Terminal_Display_VGA_Wrapper_0_0' has identified issues that may require user intervention. Please verify that the instance is correctly configured, and review any upgrade messages.
+Wrote  : <C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\bd\Fixed_Terminal_Display\Fixed_Terminal_Display.bd> 
+Wrote  : <C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/ui/bd_96255aa.ui> 
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+startgroup
+make_bd_pins_external  [get_bd_pins VGA_Wrapper_0/lockedIn]
+endgroup
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+set_property name lockedIn [get_bd_ports lockedIn_0]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+report_ip_status -name ip_status 
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/Terminal_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -archive_source_project true
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+CRITICAL WARNING: [BD 41-1348] Reset pin /TC/rst (associated clock /TC/pixel_clk) is connected to asynchronous reset source /rst.
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /VGA_Wrapper_0/pix_clk.
+Wrote  : <C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\bd\Fixed_Terminal_Display\Fixed_Terminal_Display.bd> 
+Wrote  : <C:/Capstone/Modules_to_IP/Terminal_Display/TD.srcs/sources_1/bd/Fixed_Terminal_Display/ui/bd_96255aa.ui> 
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+Verilog Output written to : c:/Capstone/Modules_to_IP/Terminal_Display/TD.gen/sources_1/bd/Fixed_Terminal_Display/synth/Fixed_Terminal_Display.v
+Verilog Output written to : c:/Capstone/Modules_to_IP/Terminal_Display/TD.gen/sources_1/bd/Fixed_Terminal_Display/sim/Fixed_Terminal_Display.v
+Verilog Output written to : c:/Capstone/Modules_to_IP/Terminal_Display/TD.gen/sources_1/bd/Fixed_Terminal_Display/hdl/Fixed_Terminal_Display_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block VGA_Wrapper_0 .
+Exporting to file c:/Capstone/Modules_to_IP/Terminal_Display/TD.gen/sources_1/bd/Fixed_Terminal_Display/hw_handoff/Fixed_Terminal_Display.hwh
+Generated Hardware Definition File c:/Capstone/Modules_to_IP/Terminal_Display/TD.gen/sources_1/bd/Fixed_Terminal_Display/synth/Fixed_Terminal_Display.hwdef
+INFO: [IP_Flow 19-5107] Inferred bus interface 'TC_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_n' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_p' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [Coretcl 2-137] starting archive...
+INFO: [Coretcl 2-1499] Saving project copy to temporary location 'C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC' for archiving project
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+INFO: [Coretcl 2-1211] Creating project copy for archival...
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+INFO: [ProjectBase 1-495] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience any problem with archiving the project, please consider setting environment variable $TEMP to a shorter path.
+Current project path is 'C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC/PrjAr/_X_'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC/PrjAr/_X_/TD.cache/ip 
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pixel_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'pixel_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'rst'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pixel_clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pixel_clk' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix5_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+INFO: [Coretcl 2-1213] Including run results for 'synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'pix_clock_generator_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_hdmi_tx_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_Terminal_Control_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'impl_1'
+INFO: [Coretcl 2-133] re-setting run 'pix_clock_generator_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_hdmi_tx_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_Terminal_Control_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1_impl_1'...
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+INFO: [Coretcl 2-1212] Importing remotely added design sources and verilog include files (if any)...
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_Terminal_Control_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_Terminal_Control_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_hdmi_tx_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_hdmi_tx_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'pix_clock_generator'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'pix_clock_generator'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'sources_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sources_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'utils_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'utils_1'
+INFO: [Coretcl 2-1209] Adding archive summary file to the project...
+INFO: [Coretcl 2-1214] Preparing project files for archive...
+INFO: [Coretcl 2-1210] Compressing project files and data...
+INFO: [Coretcl 2-1215] Project archived (c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_project_archive.zip)
+INFO: [Coretcl 2-1216] To view the archive summary log in GUI, double click on 'Design Sources->Text->archive_project_summary.txt', or open this file from the archived project directory.
+archive_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:13 . Memory (MB): peak = 2108.582 ; gain = 10.551
+ERROR: [Common 17-39] 'archive_project' failed due to earlier errors.
+ERROR: [Ipptcl 7-1488] Archiving the project failed during while trying to set the component source project.
+ipx::update_source_project_archive: Time (s): cpu = 00:00:02 ; elapsed = 00:00:13 . Memory (MB): peak = 2108.840 ; gain = 10.809
+ERROR: [Common 17-39] 'ipx::update_source_project_archive' failed due to earlier errors.
+ERROR: [IP_Flow 19-5240] Archiving the project failed during packaging.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+ipx::package_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 2108.840 ; gain = 266.070
+ERROR: [Common 17-39] 'ipx::package_project' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+report_ip_status -name ip_status 
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/Terminal_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -archive_source_project true
+INFO: [BD 41-1637] Generated targets are already up-to-date for block design 'Fixed_Terminal_Display' - hence not re-generating.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'TC_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_n' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_p' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [Coretcl 2-137] starting archive...
+INFO: [Coretcl 2-1499] Saving project copy to temporary location 'C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC' for archiving project
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+INFO: [Coretcl 2-1211] Creating project copy for archival...
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+INFO: [ProjectBase 1-495] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience any problem with archiving the project, please consider setting environment variable $TEMP to a shorter path.
+Current project path is 'C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC/PrjAr/_X_'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC/PrjAr/_X_/TD.cache/ip 
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pixel_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'pixel_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'rst'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pixel_clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pixel_clk' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix5_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'realdigital.org:realdigital:hdmi_tx:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/hdmi_tx_1.0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/hdmi_tx_1.0
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:Terminal_Control_AXI:1.0'. The one found in IP location 'c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_repo/Terminal_Control_AXI_1_0' will take precedence over the same IP in location c:/Capstone/Modules_to_IP/FTD/ip_repo/Terminal_Control_AXI_1_0
+INFO: [Coretcl 2-1213] Including run results for 'synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'pix_clock_generator_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_hdmi_tx_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_Terminal_Control_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'impl_1'
+INFO: [Coretcl 2-133] re-setting run 'pix_clock_generator_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_hdmi_tx_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_Terminal_Control_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1_impl_1'...
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+INFO: [Coretcl 2-1212] Importing remotely added design sources and verilog include files (if any)...
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_Terminal_Control_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_Terminal_Control_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_hdmi_tx_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_hdmi_tx_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'pix_clock_generator'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'pix_clock_generator'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'sources_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sources_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'utils_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'utils_1'
+INFO: [Coretcl 2-1209] Adding archive summary file to the project...
+INFO: [Coretcl 2-1214] Preparing project files for archive...
+INFO: [Coretcl 2-1210] Compressing project files and data...
+INFO: [Coretcl 2-1215] Project archived (c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_project_archive.zip)
+INFO: [Coretcl 2-1216] To view the archive summary log in GUI, double click on 'Design Sources->Text->archive_project_summary.txt', or open this file from the archived project directory.
+archive_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:12 . Memory (MB): peak = 2145.406 ; gain = 36.566
+ERROR: [Common 17-39] 'archive_project' failed due to earlier errors.
+ERROR: [Ipptcl 7-1488] Archiving the project failed during while trying to set the component source project.
+ipx::update_source_project_archive: Time (s): cpu = 00:00:03 ; elapsed = 00:00:13 . Memory (MB): peak = 2145.406 ; gain = 36.566
+ERROR: [Common 17-39] 'ipx::update_source_project_archive' failed due to earlier errors.
+ERROR: [IP_Flow 19-5240] Archiving the project failed during packaging.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+ipx::package_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:13 . Memory (MB): peak = 2145.406 ; gain = 36.566
+ERROR: [Common 17-39] 'ipx::package_project' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+set_property  ip_repo_paths  c:/Capstone/Modules_to_IP/FTD/ip_repo [current_project]
+update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/Terminal_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -archive_source_project true
+INFO: [BD 41-1637] Generated targets are already up-to-date for block design 'Fixed_Terminal_Display' - hence not re-generating.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'TC_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_n' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_p' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [Coretcl 2-137] starting archive...
+INFO: [Coretcl 2-1499] Saving project copy to temporary location 'C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC' for archiving project
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+INFO: [Coretcl 2-1211] Creating project copy for archival...
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+INFO: [ProjectBase 1-495] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience any problem with archiving the project, please consider setting environment variable $TEMP to a shorter path.
+Current project path is 'C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC/PrjAr/_X_'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is C:/Capstone/Modules_to_IP/Terminal_Display/.Xil/Vivado-53876-DESKTOP-0BFA7OC/PrjAr/_X_/TD.cache/ip 
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pixel_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'pixel_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'rst'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pixel_clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pixel_clk' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix5_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+CRITICAL WARNING: [IP_Flow 19-4751] Bus Interface 'pix_clk': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+INFO: [Coretcl 2-1213] Including run results for 'synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'pix_clock_generator_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_hdmi_tx_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_Terminal_Control_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'impl_1'
+INFO: [Coretcl 2-133] re-setting run 'pix_clock_generator_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_hdmi_tx_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_Terminal_Control_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1_impl_1'...
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+INFO: [Coretcl 2-1212] Importing remotely added design sources and verilog include files (if any)...
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_Terminal_Control_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_Terminal_Control_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'Fixed_Terminal_Display_hdmi_tx_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'Fixed_Terminal_Display_hdmi_tx_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'pix_clock_generator'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'pix_clock_generator'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'sources_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sources_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'utils_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'utils_1'
+INFO: [Coretcl 2-1209] Adding archive summary file to the project...
+INFO: [Coretcl 2-1214] Preparing project files for archive...
+INFO: [Coretcl 2-1210] Compressing project files and data...
+INFO: [Coretcl 2-1215] Project archived (c:/Capstone/Aconitum_ip_repo/Terminal_Controller/ip_project_archive.zip)
+INFO: [Coretcl 2-1216] To view the archive summary log in GUI, double click on 'Design Sources->Text->archive_project_summary.txt', or open this file from the archived project directory.
+archive_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:12 . Memory (MB): peak = 2156.234 ; gain = 5.211
+ERROR: [Common 17-39] 'archive_project' failed due to earlier errors.
+ERROR: [Ipptcl 7-1488] Archiving the project failed during while trying to set the component source project.
+ipx::update_source_project_archive: Time (s): cpu = 00:00:02 ; elapsed = 00:00:13 . Memory (MB): peak = 2156.234 ; gain = 5.211
+ERROR: [Common 17-39] 'ipx::update_source_project_archive' failed due to earlier errors.
+ERROR: [IP_Flow 19-5240] Archiving the project failed during packaging.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+ipx::package_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:13 . Memory (MB): peak = 2156.234 ; gain = 5.211
+ERROR: [Common 17-39] 'ipx::package_project' failed due to earlier errors.
+ERROR: [Common 17-180] Spawn failed: No error
+set_property sim.ip.auto_export_scripts true [current_project]
+ipx::package_project -root_dir C:/Capstone/Modules_to_IP/Terminal_Display/../ip_repo -vendor xilinx.com -library user -taxonomy /UserIP -import_files
+INFO: [BD 41-1637] Generated targets are already up-to-date for block design 'Fixed_Terminal_Display' - hence not re-generating.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'TC_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_n' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_TX_tmds_clk_p' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix5_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clkIn' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+WARNING: [IP_Flow 19-11888] Component Definition 'xilinx.com:user:Fixed_Terminal_Display_wrapper:1.0 (Fixed_Terminal_Display_wrapper_v1_0)': IP description "Fixed_Terminal_Display_wrapper_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-3158] Bus Interface 'TC_AXI': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-4751] Bus Interface 'HDMI_TX_tmds_clk_n': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-4751] Bus Interface 'HDMI_TX_tmds_clk_p': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.gen\sources_1\bd\Fixed_Terminal_Display\hdl\Fixed_Terminal_Display_wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Capstone\Modules_to_IP\Terminal_Display\TD.srcs\sources_1\new\VGA_Wrapper.v:]
+set_property name FTD_v1 [ipx::current_core]
+set_property display_name FTD_v1 [ipx::current_core]
+ipx::add_bus_interface TERMINAL_CONTROLS_AXI_ACLK_0 [ipx::current_core]
+set_property abstraction_type_vlnv xilinx.com:signal:clock_rtl:1.0 [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property bus_type_vlnv xilinx.com:signal:clock:1.0 [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property interface_mode master [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_bus_parameter FREQ_HZ [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property interface_mode slave [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+ipx::add_port_map CLK [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]
+set_property physical_name terminal_controls_axi_aclk_0 [ipx::get_port_maps CLK -of_objects [ipx::get_bus_interfaces TERMINAL_CONTROLS_AXI_ACLK_0 -of_objects [ipx::current_core]]]
+ipx::associate_bus_interfaces -busif TC_AXI -clock TERMINAL_CONTROLS_AXI_ACLK_0 [ipx::current_core]
+INFO: [IP_Flow 19-4728] Bus Interface 'TERMINAL_CONTROLS_AXI_ACLK_0': Added interface parameter 'ASSOCIATED_BUSIF' with value 'TC_AXI'.
+set_property core_revision 2 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+WARNING: [IP_Flow 19-4751] Bus Interface 'HDMI_TX_tmds_clk_n': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-4751] Bus Interface 'HDMI_TX_tmds_clk_p': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-7067] Note that bus interface 'TERMINAL_CONTROLS_AXI_ACLK_0' has a fixed FREQ_HZ of ''. This value will be respected whenever this IP is instantiated in IP Integrator.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+ipx::save_core [ipx::current_core]
+set_property  ip_repo_paths  {c:/Capstone/Modules_to_IP/ip_repo c:/Capstone/Modules_to_IP/FTD/ip_repo} [current_project]
+update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/ip_repo'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/FTD/ip_repo'.
+set_property core_revision 3 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+WARNING: [IP_Flow 19-4751] Bus Interface 'HDMI_TX_tmds_clk_n': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-4751] Bus Interface 'HDMI_TX_tmds_clk_p': FREQ_HZ bus parameter is missing for output clock interface.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix5_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix5_clkIn' has no FREQ_HZ parameter.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clkIn' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'pix_clkIn' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-7067] Note that bus interface 'TERMINAL_CONTROLS_AXI_ACLK_0' has a fixed FREQ_HZ of ''. This value will be respected whenever this IP is instantiated in IP Integrator.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path c:/Capstone/Modules_to_IP/ip_repo
+INFO: [IP_Flow 19-725] Reloaded user IP repository 'c:/Capstone/Modules_to_IP/ip_repo'
+close_project
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Apr 27 21:46:06 2026...

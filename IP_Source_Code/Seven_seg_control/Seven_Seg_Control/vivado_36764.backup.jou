@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sat Mar 14 11:59:56 2026
+# Process ID: 36764
+# Current directory: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent5060 C:\Capstone\Modules_to_IP\Seven_seg_control\Seven_Seg_Control\Seven_Seg_Control.xpr
+# Log file: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72097 MB
+# Available Virtual :35595 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.xpr
+update_compile_order -fileset sources_1

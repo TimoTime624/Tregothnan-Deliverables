@@ -1,0 +1,157 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Fri Mar 13 17:22:34 2026
+# Process ID: 4948
+# Current directory: C:/Capstone/Modules_to_IP/GPIO_Controller
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent44568 C:\Capstone\Modules_to_IP\GPIO_Controller\GPIO_Controller.xpr
+# Log file: C:/Capstone/Modules_to_IP/GPIO_Controller/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/GPIO_Controller\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72097 MB
+# Available Virtual :38271 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/ip_repo/Output_Controller_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:07 . Memory (MB): peak = 1694.070 ; gain = 422.227
+update_compile_order -fileset sources_1
+open_bd_design {C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.srcs/sources_1/bd/GPIO_Controller/GPIO_Controller.bd}
+Reading block design file <C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.srcs/sources_1/bd/GPIO_Controller/GPIO_Controller.bd>...
+Adding component instance block -- xilinx.com:user:Output_Controller:1.0 - Output_Controller_0
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding component instance block -- xilinx.com:module_ref:Debug_Selector:1.0 - Debug_Selector_0
+Successfully read diagram <GPIO_Controller> from block design file <C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.srcs/sources_1/bd/GPIO_Controller/GPIO_Controller.bd>
+WARNING: [IP_Flow 19-4318] IP-XACT file does not exist: c:/Capstone/Modules_to_IP/ip_repo/Output_Controller_1_0/component.xml. It will be created.
+update_ip_catalog -rebuild -scan_changes
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Capstone/Modules_to_IP/ip_repo/Output_Controller_1_0'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+report_ip_status -name ip_status
+update_ip_catalog -rebuild -repo_path c:/Capstone/Modules_to_IP/ip_repo/Output_Controller_1_0
+CRITICAL WARNING: [IP_Flow 19-1681] Failed to reload user IP repository 'c:/Capstone/Modules_to_IP/ip_repo/Output_Controller_1_0'. ''c:/Capstone/Modules_to_IP/ip_repo/Output_Controller_1_0' is not valid: Can't find the specified path.'
+0
+set_property  ip_repo_paths  {} [current_project]
+update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+set_property  ip_repo_paths  C:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo [current_project]
+update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo'.
+report_ip_status -name ip_status 
+upgrade_ip -vlnv xilinx.com:user:Output_Controller:1.0 [get_ips  GPIO_Controller_Output_Controller_0_0] -log ip_upgrade.log
+Upgrading 'C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.srcs/sources_1/bd/GPIO_Controller/GPIO_Controller.bd'
+INFO: [IP_Flow 19-3420] Updated GPIO_Controller_Output_Controller_0_0 to use current project options
+Wrote  : <C:\Capstone\Modules_to_IP\GPIO_Controller\GPIO_Controller.srcs\sources_1\bd\GPIO_Controller\GPIO_Controller.bd> 
+Wrote  : <C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.srcs/sources_1/bd/GPIO_Controller/ui/bd_56a1718c.ui> 
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'C:/Capstone/Modules_to_IP/GPIO_Controller/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips GPIO_Controller_Output_Controller_0_0] -no_script -sync -force -quiet
+report_ip_status -name ip_status 
+ipx::edit_ip_in_project -upgrade true -name Output_Controller_v1_0_project -directory C:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.tmp/Output_Controller_v1_0_project c:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo/Output_Controller_1_0/component.xml
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'c:/capstone/modules_to_ip/gpio_controller/gpio_controller.tmp/output_controller_v1_0_project'
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+update_compile_order -fileset sources_1
+close_project
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/GPIO_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false
+Wrote  : <C:\Capstone\Modules_to_IP\GPIO_Controller\GPIO_Controller.srcs\sources_1\bd\GPIO_Controller\GPIO_Controller.bd> 
+Verilog Output written to : c:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.gen/sources_1/bd/GPIO_Controller/synth/GPIO_Controller.v
+Verilog Output written to : c:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.gen/sources_1/bd/GPIO_Controller/sim/GPIO_Controller.v
+Verilog Output written to : c:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.gen/sources_1/bd/GPIO_Controller/hdl/GPIO_Controller_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block Output_Controller_0 .
+Exporting to file c:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.gen/sources_1/bd/GPIO_Controller/hw_handoff/GPIO_Controller.hwh
+Generated Hardware Definition File c:/Capstone/Modules_to_IP/GPIO_Controller/GPIO_Controller.gen/sources_1/bd/GPIO_Controller/synth/GPIO_Controller.hwdef
+INFO: [IP_Flow 19-5107] Inferred bus interface 'S_AXI_0' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'S_OUTPUT_AXI_0' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+WARNING: [IP_Flow 19-11888] Component Definition 'xilinx.com:user:GPIO_Controller_wrapper:1.0 (GPIO_Controller_wrapper_v1_0)': IP description "GPIO_Controller_wrapper_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-3158] Bus Interface 'S_AXI_0': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 'S_OUTPUT_AXI_0': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+ipx::unload_core c:/Capstone/Aconitum_ip_repo/GPIO_Controller/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory C:/Capstone/Aconitum_ip_repo/GPIO_Controller c:/Capstone/Aconitum_ip_repo/GPIO_Controller/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+current_project GPIO_Controller
+current_project tmp_edit_project
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property library {Urbana Board Peripherals} [ipx::current_core]
+set_property library user [ipx::current_core]
+ipx::merge_project_changes files [ipx::current_core]
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: 'c:/Capstone/Aconitum_ip_repo/GPIO_Controller/sim/GPIO_Controller_Debug_Selector_0_0.v'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: 'c:/Capstone/Aconitum_ip_repo/GPIO_Controller/sim/GPIO_Controller.v'.
+WARNING: [IP_Flow 19-5109] File Group 'xilinx_anylanguagebehavioralsimulation (Simulation)': File 'c:/Capstone/Aconitum_ip_repo/GPIO_Controller/sim/GPIO_Controller_Debug_Selector_0_0.v' does not exist in the project sources. It has been removed from the packaged IP. If still required, please add this file to the project, merge sources and re-package.
+WARNING: [IP_Flow 19-5109] File Group 'xilinx_anylanguagebehavioralsimulation (Simulation)': File 'c:/Capstone/Aconitum_ip_repo/GPIO_Controller/sim/GPIO_Controller.v' does not exist in the project sources. It has been removed from the packaged IP. If still required, please add this file to the project, merge sources and re-package.
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+WARNING: [IP_Flow 19-11888] Component Definition 'xilinx.com:user:GPIO_Controller_wrapper:1.0 (GPIO_Controller_wrapper_v1_0)': IP description "GPIO_Controller_wrapper_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-3158] Bus Interface 'S_AXI_0': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 'S_OUTPUT_AXI_0': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+set_property  ip_repo_paths  {c:/Capstone/Aconitum_ip_repo/GPIO_Controller c:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo} [current_project]
+update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Aconitum_ip_repo/GPIO_Controller'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/GPIO_Controller/ip_repo'.
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Mar 13 17:42:43 2026...

@@ -1,0 +1,88 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Mar 24 11:33:34 2026
+# Process ID: 22360
+# Current directory: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8484 C:\Capstone\Modules_to_IP\Seven_seg_control\Seven_Seg_Control\Seven_Seg_Control.xpr
+# Log file: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72097 MB
+# Available Virtual :26443 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.srcs/sources_1/bd/Seven_Seg_Control/Seven_Seg_Control.bd}
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:Seven_Seg_AXi_Interface:1.0 Seven_Seg_AXi_Interf_0
+endgroup
+set_property location {2.5 420 -126} [get_bd_cells Seven_Seg_AXi_Interf_0]
+set_property location {0.5 -90 -134} [get_bd_cells Clk_Divider_0]
+startgroup
+make_bd_pins_external  [get_bd_pins Seven_Seg_AXi_Interf_0/seg_an]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins Seven_Seg_AXi_Interf_0/seg_cat]
+endgroup
+connect_bd_net [get_bd_pins Clk_Divider_0/counter] [get_bd_pins Seven_Seg_AXi_Interf_0/outsig]
+startgroup
+make_bd_pins_external  [get_bd_pins Seven_Seg_AXi_Interf_0/clk]
+endgroup
+connect_bd_net [get_bd_ports clk_0] [get_bd_pins Clk_Divider_0/clk]
+set_property name clk_100MHz [get_bd_ports clk_0]
+set_property name CLK_100MHZz [get_bd_ports clk_100MHz]
+set_property name CLK_100MHZ [get_bd_ports CLK_100MHZz]
+startgroup
+make_bd_intf_pins_external  [get_bd_intf_pins Seven_Seg_AXi_Interf_0/S00_AXI]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins Seven_Seg_AXi_Interf_0/s00_axi_aclk]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins Seven_Seg_AXi_Interf_0/s00_axi_aresetn]
+endgroup
+set_property name Seven_Seg_AXI [get_bd_intf_ports S00_AXI_0]
+set_property name axi_aclk [get_bd_ports s00_axi_aclk_0]
+set_property name axi_aresetn [get_bd_ports s00_axi_aresetn_0]
+regenerate_bd_layout
+make_wrapper -files [get_files C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.srcs/sources_1/bd/Seven_Seg_Control/Seven_Seg_Control.bd] -top
+add_files -norecurse c:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.gen/sources_1/bd/Seven_Seg_Control/hdl/Seven_Seg_Control_wrapper.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/Seven_Seg_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -archive_source_project true
+delete_bd_objs [get_bd_intf_nets S00_AXI_0_1] [get_bd_nets s00_axi_aresetn_0_1] [get_bd_nets Seven_Seg_AXi_Interf_0_seg_an] [get_bd_nets Clk_Divider_0_counter] [get_bd_nets Seven_Seg_AXi_Interf_0_seg_cat] [get_bd_nets s00_axi_aclk_0_1] [get_bd_cells Seven_Seg_AXi_Interf_0]
+create_peripheral xilinx.com user SS_AXI 1.0 -dir C:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo
+add_peripheral_interface SS_AXI -interface_mode slave -axi_type lite [ipx::find_open_core xilinx.com:user:SS_AXI:1.0]
+generate_peripheral -driver -bfm_example_design -debug_hw_example_design [ipx::find_open_core xilinx.com:user:SS_AXI:1.0]
+write_peripheral [ipx::find_open_core xilinx.com:user:SS_AXI:1.0]
+set_property  ip_repo_paths  {C:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/SS_AXI_1_0 C:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/Seven_Seg_AXi_Interface_1_0 C:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo} [current_project]
+update_ip_catalog -rebuild
+ipx::edit_ip_in_project -upgrade true -name edit_SS_AXI_v1_0 -directory C:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/SS_AXI_1_0/component.xml
+update_compile_order -fileset sources_1
+ipx::merge_project_changes files [ipx::current_core]
+ipx::merge_project_changes hdl_parameters [ipx::current_core]
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/SS_AXI_1_0
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:SS_AXI:1.0 SS_AXI_0
+endgroup
+save_bd_design

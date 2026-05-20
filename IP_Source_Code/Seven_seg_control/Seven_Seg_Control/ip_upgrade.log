@@ -1,0 +1,77 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Tue Mar 24 12:06:32 2026
+| Host         : DESKTOP-0BFA7OC running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7s50csga324-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Seven_Seg_Control_SS_AXI_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of Seven_Seg_Control_SS_AXI_0_0 (xilinx.com:user:SS_AXI:1.0) from (Rev. 2) to (Rev. 3)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'Seven_Seg_Control_SS_AXI_0_0'. These changes may impact your design.
+
+
+-Upgraded port 'outsig' width 3 differs from original width 2
+
+-Upgrade has removed port 'seg_an'
+
+-Upgrade has removed port 'seg_cat'
+
+-Upgrade has added port 'D0_AN'
+
+-Upgrade has added port 'D0_SEG'
+
+-Upgrade has added port 'D1_AN'
+
+-Upgrade has added port 'D1_SEG'
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Tue Mar 24 11:44:07 2026
+| Host         : DESKTOP-0BFA7OC running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7s50csga324-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Seven_Seg_Control_SS_AXI_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of Seven_Seg_Control_SS_AXI_0_0 (xilinx.com:user:SS_AXI:1.0) from (Rev. 1) to (Rev. 2)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'Seven_Seg_Control_SS_AXI_0_0'. These changes may impact your design.
+
+
+-Upgrade has added port 'clk'
+
+-Upgrade has added port 'outsig'
+
+-Upgrade has added port 'seg_an'
+
+-Upgrade has added port 'seg_cat'
+
+

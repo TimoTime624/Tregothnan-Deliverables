@@ -1,0 +1,35 @@
+{
+	"version": "1.0",
+	"modules": {
+		"Fixed_Terminal_Display": {
+			"proto_instances": {
+				"/TC_AXI/Terminal_Controls_AXI": {
+					"interface": "xilinx.com:interface:aximm:1.0",
+					"ports": {
+						"ACLK": { "actual": "terminal_controls_axi_aclk"},
+						"ARADDR": { "actual": "terminal_controls_axi_araddr[3:0]"},
+						"ARESETN": { "actual": "terminal_controls_axi_aresetn"},
+						"ARPROT": { "actual": "terminal_controls_axi_arprot[2:0]"},
+						"ARREADY": { "actual": "terminal_controls_axi_arready"},
+						"ARVALID": { "actual": "terminal_controls_axi_arvalid"},
+						"AWADDR": { "actual": "terminal_controls_axi_awaddr[3:0]"},
+						"AWPROT": { "actual": "terminal_controls_axi_awprot[2:0]"},
+						"AWREADY": { "actual": "terminal_controls_axi_awready"},
+						"AWVALID": { "actual": "terminal_controls_axi_awvalid"},
+						"BREADY": { "actual": "terminal_controls_axi_bready"},
+						"BRESP": { "actual": "terminal_controls_axi_bresp[1:0]"},
+						"BVALID": { "actual": "terminal_controls_axi_bvalid"},
+						"RDATA": { "actual": "terminal_controls_axi_rdata[31:0]"},
+						"RREADY": { "actual": "terminal_controls_axi_rready"},
+						"RRESP": { "actual": "terminal_controls_axi_rresp[1:0]"},
+						"RVALID": { "actual": "terminal_controls_axi_rvalid"},
+						"WDATA": { "actual": "terminal_controls_axi_wdata[31:0]"},
+						"WREADY": { "actual": "terminal_controls_axi_wready"},
+						"WSTRB": { "actual": "terminal_controls_axi_wstrb[3:0]"},
+						"WVALID": { "actual": "terminal_controls_axi_wvalid"}
+					}
+				}
+			}
+		}
+	}
+}

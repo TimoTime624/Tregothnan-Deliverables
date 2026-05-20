@@ -1,0 +1,15 @@
+{
+  "name": "Aconitum_Prototype",
+  "type": "HOST",
+  "platform": "C:\\Capstone\\IP_Test_WS\\Low_Slack_Plat_3\\export\\Low_Slack_Plat_3\\Low_Slack_Plat_3.xpfm",
+  "domain": "standalone_microblaze_riscv_0",
+  "cpuInstance": "microblaze_riscv_0",
+  "cpuType": "microblaze_riscv",
+  "os": "standalone",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": []
+  },
+  "domainRealName": "standalone_microblaze_riscv_0",
+  "applicationFlow": "EMBEDDED"
+}

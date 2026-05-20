@@ -1,0 +1,703 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x38C48D6EC57B92A6",
+      "device": "xc7s50csga324-1",
+      "gen_directory": "../../../../TD.gen/sources_1/bd/Fixed_Terminal_Display",
+      "name": "Fixed_Terminal_Display",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.1"
+    },
+    "design_tree": {
+      "VGA_Controller": "",
+      "TC": "",
+      "hdmi_tx_0": "",
+      "TC_AXI": ""
+    },
+    "interface_ports": {
+      "HDMI_TX": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:hdmi:2.0",
+        "vlnv": "xilinx.com:interface:hdmi_rtl:2.0",
+        "port_maps": {
+          "TMDS_CLK_N": {
+            "physical_name": "HDMI_TX_tmds_clk_n",
+            "direction": "O"
+          },
+          "TMDS_DATA_N": {
+            "physical_name": "HDMI_TX_tmds_data_n",
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          },
+          "TMDS_CLK_P": {
+            "physical_name": "HDMI_TX_tmds_clk_p",
+            "direction": "O"
+          },
+          "TMDS_DATA_P": {
+            "physical_name": "HDMI_TX_tmds_data_p",
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          }
+        }
+      },
+      "TC_AXI": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+        "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+        "parameters": {
+          "ADDR_WIDTH": {
+            "value": "16"
+          },
+          "ARUSER_WIDTH": {
+            "value": "0"
+          },
+          "AWUSER_WIDTH": {
+            "value": "0"
+          },
+          "BUSER_WIDTH": {
+            "value": "0"
+          },
+          "CLK_DOMAIN": {
+            "value": "Fixed_Terminal_Display_terminal_controls_axi_aclk_0",
+            "value_src": "default"
+          },
+          "DATA_WIDTH": {
+            "value": "32"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "HAS_BRESP": {
+            "value": "1"
+          },
+          "HAS_BURST": {
+            "value": "0"
+          },
+          "HAS_CACHE": {
+            "value": "0"
+          },
+          "HAS_LOCK": {
+            "value": "0"
+          },
+          "HAS_PROT": {
+            "value": "1"
+          },
+          "HAS_QOS": {
+            "value": "0"
+          },
+          "HAS_REGION": {
+            "value": "0"
+          },
+          "HAS_RRESP": {
+            "value": "1"
+          },
+          "HAS_WSTRB": {
+            "value": "1"
+          },
+          "ID_WIDTH": {
+            "value": "0"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "MAX_BURST_LENGTH": {
+            "value": "1"
+          },
+          "NUM_READ_OUTSTANDING": {
+            "value": "1"
+          },
+          "NUM_READ_THREADS": {
+            "value": "1"
+          },
+          "NUM_WRITE_OUTSTANDING": {
+            "value": "1"
+          },
+          "NUM_WRITE_THREADS": {
+            "value": "1"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          },
+          "PROTOCOL": {
+            "value": "AXI4LITE"
+          },
+          "READ_WRITE_MODE": {
+            "value": "READ_WRITE"
+          },
+          "RUSER_BITS_PER_BYTE": {
+            "value": "0"
+          },
+          "RUSER_WIDTH": {
+            "value": "0"
+          },
+          "SUPPORTS_NARROW_BURST": {
+            "value": "0"
+          },
+          "WUSER_BITS_PER_BYTE": {
+            "value": "0"
+          },
+          "WUSER_WIDTH": {
+            "value": "0"
+          }
+        },
+        "address_space_ref": "TC_AXI",
+        "base_address": {
+          "minimum": "0x00000000",
+          "maximum": "0x0000FFFF",
+          "width": "16"
+        },
+        "port_maps": {
+          "AWADDR": {
+            "physical_name": "TC_AXI_awaddr",
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "AWPROT": {
+            "physical_name": "TC_AXI_awprot",
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "AWVALID": {
+            "physical_name": "TC_AXI_awvalid",
+            "direction": "I"
+          },
+          "AWREADY": {
+            "physical_name": "TC_AXI_awready",
+            "direction": "O"
+          },
+          "WDATA": {
+            "physical_name": "TC_AXI_wdata",
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "WSTRB": {
+            "physical_name": "TC_AXI_wstrb",
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "WVALID": {
+            "physical_name": "TC_AXI_wvalid",
+            "direction": "I"
+          },
+          "WREADY": {
+            "physical_name": "TC_AXI_wready",
+            "direction": "O"
+          },
+          "BRESP": {
+            "physical_name": "TC_AXI_bresp",
+            "direction": "O",
+            "left": "1",
+            "right": "0"
+          },
+          "BVALID": {
+            "physical_name": "TC_AXI_bvalid",
+            "direction": "O"
+          },
+          "BREADY": {
+            "physical_name": "TC_AXI_bready",
+            "direction": "I"
+          },
+          "ARADDR": {
+            "physical_name": "TC_AXI_araddr",
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "ARPROT": {
+            "physical_name": "TC_AXI_arprot",
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "ARVALID": {
+            "physical_name": "TC_AXI_arvalid",
+            "direction": "I"
+          },
+          "ARREADY": {
+            "physical_name": "TC_AXI_arready",
+            "direction": "O"
+          },
+          "RDATA": {
+            "physical_name": "TC_AXI_rdata",
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "RRESP": {
+            "physical_name": "TC_AXI_rresp",
+            "direction": "O",
+            "left": "1",
+            "right": "0"
+          },
+          "RVALID": {
+            "physical_name": "TC_AXI_rvalid",
+            "direction": "O"
+          },
+          "RREADY": {
+            "physical_name": "TC_AXI_rready",
+            "direction": "I"
+          }
+        }
+      }
+    },
+    "ports": {
+      "rst": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "POLARITY": {
+            "value": "ACTIVE_HIGH"
+          }
+        }
+      },
+      "terminal_controls_axi_aclk_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "TC_AXI"
+          }
+        }
+      },
+      "terminal_controls_axi_aresetn_0": {
+        "type": "rst",
+        "direction": "I"
+      },
+      "pix_clkIn": {
+        "type": "clk",
+        "direction": "I"
+      },
+      "pix5_clkIn": {
+        "type": "clk",
+        "direction": "I"
+      },
+      "lockedIn": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "VGA_Controller": {
+        "vlnv": "xilinx.com:module_ref:VGA_Wrapper:1.0",
+        "ip_revision": "1",
+        "xci_name": "Fixed_Terminal_Display_VGA_Wrapper_0_0",
+        "xci_path": "ip\\Fixed_Terminal_Display_VGA_Wrapper_0_0\\Fixed_Terminal_Display_VGA_Wrapper_0_0.xci",
+        "inst_hier_path": "VGA_Controller",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "VGA_Wrapper",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "pix_clkIn": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "Fixed_Terminal_Display_pix_clkIn_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "pix5_clkIn": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "Fixed_Terminal_Display_pix5_clkIn_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH",
+                "value_src": "user_prop"
+              }
+            }
+          },
+          "lockedIn": {
+            "direction": "I"
+          },
+          "pix_clk": {
+            "type": "clk",
+            "direction": "O"
+          },
+          "pix5_clk": {
+            "type": "clk",
+            "direction": "O"
+          },
+          "locked": {
+            "direction": "O"
+          },
+          "hsync": {
+            "direction": "O"
+          },
+          "vsync": {
+            "direction": "O"
+          },
+          "vde": {
+            "direction": "O"
+          },
+          "x_pix": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "y_pix": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          }
+        }
+      },
+      "TC": {
+        "vlnv": "xilinx.com:module_ref:Terminal_Control:1.0",
+        "ip_revision": "1",
+        "xci_name": "Fixed_Terminal_Display_Terminal_Control_0_0",
+        "xci_path": "ip\\Fixed_Terminal_Display_Terminal_Control_0_0\\Fixed_Terminal_Display_Terminal_Control_0_0.xci",
+        "inst_hier_path": "TC",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "Terminal_Control",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "pixel_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "Fixed_Terminal_Display_VGA_Wrapper_0_0_pix_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "axi_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "Fixed_Terminal_Display_terminal_controls_axi_aclk_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH",
+                "value_src": "user_prop"
+              }
+            }
+          },
+          "colors": {
+            "direction": "I",
+            "left": "23",
+            "right": "0"
+          },
+          "character_input": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "write_x": {
+            "direction": "I",
+            "left": "5",
+            "right": "0"
+          },
+          "write_y": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "write_en": {
+            "direction": "I"
+          },
+          "cursor_x": {
+            "direction": "I",
+            "left": "5",
+            "right": "0"
+          },
+          "cursor_y": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "y_pix": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "x_pix": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "red": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "green": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "blue": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "hsync_in": {
+            "direction": "I"
+          },
+          "vsync_in": {
+            "direction": "I"
+          },
+          "vde_in": {
+            "direction": "I"
+          },
+          "hsync_out": {
+            "direction": "O"
+          },
+          "vsync_out": {
+            "direction": "O"
+          },
+          "vde_out": {
+            "direction": "O"
+          }
+        }
+      },
+      "hdmi_tx_0": {
+        "vlnv": "realdigital.org:realdigital:hdmi_tx:1.0",
+        "ip_revision": "2",
+        "xci_name": "Fixed_Terminal_Display_hdmi_tx_0_0",
+        "xci_path": "ip\\Fixed_Terminal_Display_hdmi_tx_0_0\\Fixed_Terminal_Display_hdmi_tx_0_0.xci",
+        "inst_hier_path": "hdmi_tx_0"
+      },
+      "TC_AXI": {
+        "vlnv": "xilinx.com:user:Terminal_Control_AXI:1.0",
+        "ip_revision": "6",
+        "xci_name": "Fixed_Terminal_Display_Terminal_Control_AXI_0_1",
+        "xci_path": "ip\\Fixed_Terminal_Display_Terminal_Control_AXI_0_1\\Fixed_Terminal_Display_Terminal_Control_AXI_0_1.xci",
+        "inst_hier_path": "TC_AXI"
+      }
+    },
+    "interface_nets": {
+      "Terminal_Controls_AXI_0_1": {
+        "interface_ports": [
+          "TC_AXI",
+          "TC_AXI/Terminal_Controls_AXI"
+        ]
+      },
+      "hdmi_tx_0_hdmi_tx": {
+        "interface_ports": [
+          "HDMI_TX",
+          "hdmi_tx_0/hdmi_tx"
+        ]
+      }
+    },
+    "nets": {
+      "TC_AXI_character": {
+        "ports": [
+          "TC_AXI/character",
+          "TC/character_input"
+        ]
+      },
+      "TC_AXI_colors": {
+        "ports": [
+          "TC_AXI/colors",
+          "TC/colors"
+        ]
+      },
+      "TC_AXI_cursor_x": {
+        "ports": [
+          "TC_AXI/cursor_x",
+          "TC/cursor_x"
+        ]
+      },
+      "TC_AXI_cursor_y": {
+        "ports": [
+          "TC_AXI/cursor_y",
+          "TC/cursor_y"
+        ]
+      },
+      "TC_AXI_write_en": {
+        "ports": [
+          "TC_AXI/write_en",
+          "TC/write_en"
+        ]
+      },
+      "TC_AXI_write_x": {
+        "ports": [
+          "TC_AXI/write_x",
+          "TC/write_x"
+        ]
+      },
+      "TC_AXI_write_y": {
+        "ports": [
+          "TC_AXI/write_y",
+          "TC/write_y"
+        ]
+      },
+      "Terminal_Control_0_blue": {
+        "ports": [
+          "TC/blue",
+          "hdmi_tx_0/blue"
+        ]
+      },
+      "Terminal_Control_0_green": {
+        "ports": [
+          "TC/green",
+          "hdmi_tx_0/green"
+        ]
+      },
+      "Terminal_Control_0_hsync_out": {
+        "ports": [
+          "TC/hsync_out",
+          "hdmi_tx_0/hsync"
+        ]
+      },
+      "Terminal_Control_0_red": {
+        "ports": [
+          "TC/red",
+          "hdmi_tx_0/red"
+        ]
+      },
+      "Terminal_Control_0_vde_out": {
+        "ports": [
+          "TC/vde_out",
+          "hdmi_tx_0/vde"
+        ]
+      },
+      "Terminal_Control_0_vsync_out": {
+        "ports": [
+          "TC/vsync_out",
+          "hdmi_tx_0/vsync"
+        ]
+      },
+      "VGA_Wrapper_0_hsync": {
+        "ports": [
+          "VGA_Controller/hsync",
+          "TC/hsync_in"
+        ]
+      },
+      "VGA_Wrapper_0_locked": {
+        "ports": [
+          "VGA_Controller/locked",
+          "hdmi_tx_0/pix_clk_locked"
+        ]
+      },
+      "VGA_Wrapper_0_pix5_clk": {
+        "ports": [
+          "VGA_Controller/pix5_clk",
+          "hdmi_tx_0/pix_clkx5"
+        ]
+      },
+      "VGA_Wrapper_0_pix_clk": {
+        "ports": [
+          "VGA_Controller/pix_clk",
+          "TC/pixel_clk",
+          "hdmi_tx_0/pix_clk"
+        ]
+      },
+      "VGA_Wrapper_0_vde": {
+        "ports": [
+          "VGA_Controller/vde",
+          "TC/vde_in"
+        ]
+      },
+      "VGA_Wrapper_0_vsync": {
+        "ports": [
+          "VGA_Controller/vsync",
+          "TC/vsync_in"
+        ]
+      },
+      "VGA_Wrapper_0_x_pix": {
+        "ports": [
+          "VGA_Controller/x_pix",
+          "TC/x_pix"
+        ]
+      },
+      "VGA_Wrapper_0_y_pix": {
+        "ports": [
+          "VGA_Controller/y_pix",
+          "TC/y_pix"
+        ]
+      },
+      "lockedIn_0_1": {
+        "ports": [
+          "lockedIn",
+          "VGA_Controller/lockedIn"
+        ]
+      },
+      "pix5_clkIn_0_1": {
+        "ports": [
+          "pix5_clkIn",
+          "VGA_Controller/pix5_clkIn"
+        ]
+      },
+      "pix_clkIn_0_1": {
+        "ports": [
+          "pix_clkIn",
+          "VGA_Controller/pix_clkIn"
+        ]
+      },
+      "rst_0_1": {
+        "ports": [
+          "rst",
+          "VGA_Controller/rst",
+          "TC/rst",
+          "hdmi_tx_0/rst"
+        ]
+      },
+      "terminal_controls_axi_aclk_0_1": {
+        "ports": [
+          "terminal_controls_axi_aclk_0",
+          "TC/axi_clk",
+          "TC_AXI/terminal_controls_axi_aclk"
+        ]
+      },
+      "terminal_controls_axi_aresetn_0_1": {
+        "ports": [
+          "terminal_controls_axi_aresetn_0",
+          "TC_AXI/terminal_controls_axi_aresetn"
+        ]
+      }
+    },
+    "addressing": {
+      "/": {
+        "address_spaces": {
+          "TC_AXI": {
+            "range": "64K",
+            "width": "16",
+            "segments": {
+              "SEG_TC_AXI_Terminal_Controls_AXI_reg": {
+                "address_block": "/TC_AXI/Terminal_Controls_AXI/Terminal_Controls_AXI_reg",
+                "offset": "0x0000",
+                "range": "4K",
+                "offset_base_param": "C_Terminal_Controls_AXI_BASEADDR",
+                "offset_high_param": "C_Terminal_Controls_AXI_HIGHADDR"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,371 @@
+
+*** Running vivado
+    with args -log Fixed_Terminal_Display_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fixed_Terminal_Display_wrapper.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Mon Apr 27 18:44:46 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Fixed_Terminal_Display_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Capstone/Aconitum_ip_repo/Fixed_Terminal_Display_Controller'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository 'c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/ip_repo/Terminal_Control_AXI_1_0'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/utils_1/imports/synth_1/Fixed_Terminal_Display_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/utils_1/imports/synth_1/Fixed_Terminal_Display_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Fixed_Terminal_Display_wrapper -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Device 21-9227] Part: xc7s50csga324-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 42048
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 1511.855 ; gain = 446.641
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display_wrapper' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/hdl/Fixed_Terminal_Display_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display' [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/synth/Fixed_Terminal_Display.v:13]
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display_Terminal_Control_0_0' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_Terminal_Control_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display_Terminal_Control_0_0' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_Terminal_Control_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_Terminal_Control_AXI_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_Terminal_Control_AXI_0_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display_VGA_Wrapper_0_0' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_VGA_Wrapper_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display_VGA_Wrapper_0_0' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_VGA_Wrapper_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Fixed_Terminal_Display_hdmi_tx_0_0' [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_hdmi_tx_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display_hdmi_tx_0_0' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/.Xil/Vivado-15340-DESKTOP-0BFA7OC/realtime/Fixed_Terminal_Display_hdmi_tx_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display' (0#1) [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/synth/Fixed_Terminal_Display.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'Fixed_Terminal_Display_wrapper' (0#1) [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/hdl/Fixed_Terminal_Display_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1621.746 ; gain = 556.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1621.746 ; gain = 556.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1621.746 ; gain = 556.531
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1621.746 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_VGA_Wrapper_0_0/Fixed_Terminal_Display_VGA_Wrapper_0_0/Fixed_Terminal_Display_VGA_Wrapper_0_0_in_context.xdc] for cell 'Fixed_Terminal_Display_i/VGA_Wrapper_0'
+Finished Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_VGA_Wrapper_0_0/Fixed_Terminal_Display_VGA_Wrapper_0_0/Fixed_Terminal_Display_VGA_Wrapper_0_0_in_context.xdc] for cell 'Fixed_Terminal_Display_i/VGA_Wrapper_0'
+Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_Terminal_Control_0_0/Fixed_Terminal_Display_Terminal_Control_0_0/Fixed_Terminal_Display_Terminal_Control_0_0_in_context.xdc] for cell 'Fixed_Terminal_Display_i/TC'
+Finished Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_Terminal_Control_0_0/Fixed_Terminal_Display_Terminal_Control_0_0/Fixed_Terminal_Display_Terminal_Control_0_0_in_context.xdc] for cell 'Fixed_Terminal_Display_i/TC'
+Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc] for cell 'Fixed_Terminal_Display_i/hdmi_tx_0'
+Finished Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc] for cell 'Fixed_Terminal_Display_i/hdmi_tx_0'
+Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_Terminal_Control_AXI_0_1/Fixed_Terminal_Display_Terminal_Control_AXI_0_1/Fixed_Terminal_Display_Terminal_Control_AXI_0_1_in_context.xdc] for cell 'Fixed_Terminal_Display_i/TC_AXI'
+Finished Parsing XDC File [c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_Terminal_Control_AXI_0_1/Fixed_Terminal_Display_Terminal_Control_AXI_0_1/Fixed_Terminal_Display_Terminal_Control_AXI_0_1_in_context.xdc] for cell 'Fixed_Terminal_Display_i/TC_AXI'
+Parsing XDC File [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc]
+WARNING: [Vivado 12-584] No ports matched 'CLK_100MHZ'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:4]
+WARNING: [Vivado 12-584] No ports matched 'SW[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:12]
+WARNING: [Vivado 12-584] No ports matched 'SW[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:13]
+WARNING: [Vivado 12-584] No ports matched 'SW[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:14]
+WARNING: [Vivado 12-584] No ports matched 'SW[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:15]
+WARNING: [Vivado 12-584] No ports matched 'SW[4]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:16]
+WARNING: [Vivado 12-584] No ports matched 'SW[5]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:17]
+WARNING: [Vivado 12-584] No ports matched 'SW[6]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:18]
+WARNING: [Vivado 12-584] No ports matched 'SW[7]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:19]
+WARNING: [Vivado 12-584] No ports matched 'SW[8]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:20]
+WARNING: [Vivado 12-584] No ports matched 'SW[9]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:21]
+WARNING: [Vivado 12-584] No ports matched 'SW[10]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:22]
+WARNING: [Vivado 12-584] No ports matched 'SW[11]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:23]
+WARNING: [Vivado 12-584] No ports matched 'SW[12]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:24]
+WARNING: [Vivado 12-584] No ports matched 'SW[13]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:25]
+WARNING: [Vivado 12-584] No ports matched 'SW[14]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:26]
+WARNING: [Vivado 12-584] No ports matched 'SW[15]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:27]
+WARNING: [Vivado 12-584] No ports matched 'LED[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:30]
+WARNING: [Vivado 12-584] No ports matched 'LED[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:31]
+WARNING: [Vivado 12-584] No ports matched 'LED[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:32]
+WARNING: [Vivado 12-584] No ports matched 'LED[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:33]
+WARNING: [Vivado 12-584] No ports matched 'LED[4]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:34]
+WARNING: [Vivado 12-584] No ports matched 'LED[5]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:35]
+WARNING: [Vivado 12-584] No ports matched 'LED[6]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:36]
+WARNING: [Vivado 12-584] No ports matched 'LED[7]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:37]
+WARNING: [Vivado 12-584] No ports matched 'LED[8]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:38]
+WARNING: [Vivado 12-584] No ports matched 'LED[9]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:39]
+WARNING: [Vivado 12-584] No ports matched 'LED[10]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:40]
+WARNING: [Vivado 12-584] No ports matched 'LED[11]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:41]
+WARNING: [Vivado 12-584] No ports matched 'LED[12]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:42]
+WARNING: [Vivado 12-584] No ports matched 'LED[13]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:43]
+WARNING: [Vivado 12-584] No ports matched 'LED[14]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:44]
+WARNING: [Vivado 12-584] No ports matched 'LED[15]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:45]
+WARNING: [Vivado 12-584] No ports matched 'BTN[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:48]
+WARNING: [Vivado 12-584] No ports matched 'BTN[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:49]
+WARNING: [Vivado 12-584] No ports matched 'BTN[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:50]
+WARNING: [Vivado 12-584] No ports matched 'BTN[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:51]
+WARNING: [Vivado 12-584] No ports matched 'RGB[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:54]
+WARNING: [Vivado 12-584] No ports matched 'RGB[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:55]
+WARNING: [Vivado 12-584] No ports matched 'RGB[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:56]
+WARNING: [Vivado 12-584] No ports matched 'RGB[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:57]
+WARNING: [Vivado 12-584] No ports matched 'RGB[4]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:58]
+WARNING: [Vivado 12-584] No ports matched 'RGB[5]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:59]
+WARNING: [Vivado 12-584] No ports matched 'D0_AN[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:62]
+WARNING: [Vivado 12-584] No ports matched 'D0_AN[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:63]
+WARNING: [Vivado 12-584] No ports matched 'D0_AN[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:64]
+WARNING: [Vivado 12-584] No ports matched 'D0_AN[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:65]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:66]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:67]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:68]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:69]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[4]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:70]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[5]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:71]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[6]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:72]
+WARNING: [Vivado 12-584] No ports matched 'D0_SEG[7]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:73]
+WARNING: [Vivado 12-584] No ports matched 'D1_AN[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:76]
+WARNING: [Vivado 12-584] No ports matched 'D1_AN[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:77]
+WARNING: [Vivado 12-584] No ports matched 'D1_AN[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:78]
+WARNING: [Vivado 12-584] No ports matched 'D1_AN[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:79]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[0]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:80]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[1]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:81]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[2]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:82]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[3]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:83]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[4]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:84]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[5]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:85]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[6]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:86]
+WARNING: [Vivado 12-584] No ports matched 'D1_SEG[7]'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:87]
+WARNING: [Vivado 12-584] No ports matched 'HDMI_CEC_IN'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:102]
+WARNING: [Vivado 12-584] No ports matched 'HDMI_HPD'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:103]
+WARNING: [Vivado 12-584] No ports matched 'HDMI_I2C_SCL'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:104]
+WARNING: [Vivado 12-584] No ports matched 'HDMI_I2C-SDA'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:105]
+WARNING: [Vivado 12-584] No ports matched 'USB_SPI_MISO'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:108]
+WARNING: [Vivado 12-584] No ports matched 'USB_SPI_MOSI'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:109]
+WARNING: [Vivado 12-584] No ports matched 'USB_SPI_CCLK'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:110]
+WARNING: [Vivado 12-584] No ports matched 'USB_SS_B'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:111]
+WARNING: [Vivado 12-584] No ports matched 'USB_RESET_B'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:112]
+WARNING: [Vivado 12-584] No ports matched 'USB_INT'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:113]
+WARNING: [Vivado 12-584] No ports matched 'SD_DQ0'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:116]
+WARNING: [Vivado 12-584] No ports matched 'SD_DQ1'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:117]
+WARNING: [Vivado 12-584] No ports matched 'SD_DQ2'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:118]
+WARNING: [Vivado 12-584] No ports matched 'SD_DQ3'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:119]
+WARNING: [Vivado 12-584] No ports matched 'SD_CMD'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:120]
+WARNING: [Vivado 12-584] No ports matched 'SD_CLK'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:121]
+WARNING: [Vivado 12-584] No ports matched 'SD_CD_N'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:122]
+WARNING: [Vivado 12-584] No ports matched 'SPKL'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:125]
+WARNING: [Vivado 12-584] No ports matched 'SPKR'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:126]
+WARNING: [Vivado 12-584] No ports matched 'MIC_CLK'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:129]
+WARNING: [Vivado 12-584] No ports matched 'MIC_DATA'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:130]
+WARNING: [Vivado 12-584] No ports matched 'AD1_P'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:133]
+WARNING: [Vivado 12-584] No ports matched 'AD1_N'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:134]
+WARNING: [Vivado 12-584] No ports matched 'AD15_P'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:135]
+WARNING: [Vivado 12-584] No ports matched 'AD15_N'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:136]
+WARNING: [Vivado 12-584] No ports matched 'SEL_JOYSTICK'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:137]
+WARNING: [Vivado 12-584] No ports matched 'BLE_UART_TXD'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:140]
+WARNING: [Vivado 12-584] No ports matched 'BLE_UART_RXD'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:141]
+WARNING: [Vivado 12-584] No ports matched 'BLE_UART_RTS'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:142]
+WARNING: [Vivado 12-584] No ports matched 'BLE_UART_CTS'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:143]
+WARNING: [Vivado 12-584] No ports matched 'UART_txd'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:144]
+WARNING: [Vivado 12-584] No ports matched 'UART_rxd'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:145]
+WARNING: [Vivado 12-584] No ports matched 'QSPI_DQ0'. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:148]
+INFO: [Common 17-14] Message 'Vivado 12-584' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:148]
+CRITICAL WARNING: [Common 17-163] Missing value for option 'objects', please type 'set_property -help' for usage info. [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc:467]
+Finished Parsing XDC File [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/Fixed_Terminal_Display_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.srcs/constrs_1/new/const.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Fixed_Terminal_Display_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Fixed_Terminal_Display_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1648.449 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1648.449 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_clk_n. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 1).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_clk_n. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 2).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_clk_p. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_clk_p. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 4).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_n[0]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 5).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_n[0]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 6).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_n[1]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 7).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_n[1]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 8).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_n[2]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 9).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_n[2]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 10).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_p[0]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 11).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_p[0]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 12).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_p[1]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 13).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_p[1]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 14).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_p[2]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 15).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_tmds_data_p[2]. (constraint file  c:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.gen/sources_1/bd/Fixed_Terminal_Display/ip/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0/Fixed_Terminal_Display_hdmi_tx_0_0_in_context.xdc, line 16).
+Applied set_property KEEP_HIERARCHY = SOFT for Fixed_Terminal_Display_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Fixed_Terminal_Display_i/VGA_Wrapper_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Fixed_Terminal_Display_i/TC. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Fixed_Terminal_Display_i/hdmi_tx_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Fixed_Terminal_Display_i/TC_AXI. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------------------------+----------+
+|      |BlackBox name                                   |Instances |
++------+------------------------------------------------+----------+
+|1     |Fixed_Terminal_Display_Terminal_Control_0_0     |         1|
+|2     |Fixed_Terminal_Display_Terminal_Control_AXI_0_1 |         1|
+|3     |Fixed_Terminal_Display_VGA_Wrapper_0_0          |         1|
+|4     |Fixed_Terminal_Display_hdmi_tx_0_0              |         1|
++------+------------------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------------------+------+
+|      |Cell                                          |Count |
++------+----------------------------------------------+------+
+|1     |Fixed_Terminal_Display_Terminal_Control_0     |     1|
+|2     |Fixed_Terminal_Display_Terminal_Control_AXI_0 |     1|
+|3     |Fixed_Terminal_Display_VGA_Wrapper_0          |     1|
+|4     |Fixed_Terminal_Display_hdmi_tx_0              |     1|
+|5     |IBUF                                          |    60|
+|6     |OBUF                                          |    41|
++------+----------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1648.449 ; gain = 583.234
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 1648.449 ; gain = 556.531
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1648.449 ; gain = 583.234
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1648.449 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1648.449 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: f39fc725
+INFO: [Common 17-83] Releasing license: Synthesis
+36 Infos, 104 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1648.449 ; gain = 981.879
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1648.449 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Capstone/Modules_to_IP/Fixed_Terminal_Display/Fixed_Terminal_Display.runs/synth_1/Fixed_Terminal_Display_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Fixed_Terminal_Display_wrapper_utilization_synth.rpt -pb Fixed_Terminal_Display_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Apr 27 18:45:17 2026...

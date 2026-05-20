@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sun May  3 19:28:55 2026
+| Host         : DESKTOP-0BFA7OC running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7s50csga324-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Fixed_Terminal_Display_hdmi_tx_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the update of Fixed_Terminal_Display_hdmi_tx_0_0 (realdigital.org:realdigital:hdmi_tx:1.0 (Rev. 2)) to current project options.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sun May  3 19:28:55 2026
+| Host         : DESKTOP-0BFA7OC running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7s50csga324-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Fixed_Terminal_Display_Terminal_Control_AXI_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the update of Fixed_Terminal_Display_Terminal_Control_AXI_0_1 (xilinx.com:user:Terminal_Control_AXI:1.0 (Rev. 6)) to current project options.
+

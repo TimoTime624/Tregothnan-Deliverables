@@ -1,0 +1,35 @@
+{
+	"version": "1.0",
+	"modules": {
+		"Seven_Seg_Control": {
+			"proto_instances": {
+				"/SS_AXI_0/SS_AXI": {
+					"interface": "xilinx.com:interface:aximm:1.0",
+					"ports": {
+						"ACLK": { "actual": "ss_axi_aclk"},
+						"ARADDR": { "actual": "ss_axi_araddr[3:0]"},
+						"ARESETN": { "actual": "ss_axi_aresetn"},
+						"ARPROT": { "actual": "ss_axi_arprot[2:0]"},
+						"ARREADY": { "actual": "ss_axi_arready"},
+						"ARVALID": { "actual": "ss_axi_arvalid"},
+						"AWADDR": { "actual": "ss_axi_awaddr[3:0]"},
+						"AWPROT": { "actual": "ss_axi_awprot[2:0]"},
+						"AWREADY": { "actual": "ss_axi_awready"},
+						"AWVALID": { "actual": "ss_axi_awvalid"},
+						"BREADY": { "actual": "ss_axi_bready"},
+						"BRESP": { "actual": "ss_axi_bresp[1:0]"},
+						"BVALID": { "actual": "ss_axi_bvalid"},
+						"RDATA": { "actual": "ss_axi_rdata[31:0]"},
+						"RREADY": { "actual": "ss_axi_rready"},
+						"RRESP": { "actual": "ss_axi_rresp[1:0]"},
+						"RVALID": { "actual": "ss_axi_rvalid"},
+						"WDATA": { "actual": "ss_axi_wdata[31:0]"},
+						"WREADY": { "actual": "ss_axi_wready"},
+						"WSTRB": { "actual": "ss_axi_wstrb[3:0]"},
+						"WVALID": { "actual": "ss_axi_wvalid"}
+					}
+				}
+			}
+		}
+	}
+}

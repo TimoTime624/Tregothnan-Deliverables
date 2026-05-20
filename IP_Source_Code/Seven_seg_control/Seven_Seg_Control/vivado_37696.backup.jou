@@ -1,0 +1,78 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Mar 24 11:43:22 2026
+# Process ID: 37696
+# Current directory: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent39684 C:\Capstone\Modules_to_IP\Seven_seg_control\Seven_Seg_Control\Seven_Seg_Control.xpr
+# Log file: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/vivado.log
+# Journal file: C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control\vivado.jou
+# Running On        :DESKTOP-0BFA7OC
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :AMD Ryzen 9 7950X 16-Core Processor            
+# CPU Frequency     :4492 MHz
+# CPU Physical cores:16
+# CPU Logical cores :32
+# Host memory       :67802 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72097 MB
+# Available Virtual :26423 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.srcs/sources_1/bd/Seven_Seg_Control/Seven_Seg_Control.bd}
+report_ip_status -name ip_status 
+upgrade_ip -vlnv xilinx.com:user:SS_AXI:1.0 [get_ips  Seven_Seg_Control_SS_AXI_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips Seven_Seg_Control_SS_AXI_0_0] -no_script -sync -force -quiet
+connect_bd_intf_net [get_bd_intf_ports Seven_Seg_AXI] [get_bd_intf_pins SS_AXI_0/SS_AXI]
+connect_bd_net [get_bd_ports CLK_100MHZ] [get_bd_pins SS_AXI_0/clk]
+connect_bd_net [get_bd_pins SS_AXI_0/outsig] [get_bd_pins Clk_Divider_0/counter]
+connect_bd_net [get_bd_ports axi_aclk] [get_bd_pins SS_AXI_0/ss_axi_aclk]
+connect_bd_net [get_bd_ports axi_aresetn] [get_bd_pins SS_AXI_0/ss_axi_aresetn]
+connect_bd_net [get_bd_ports seg_an_0] [get_bd_pins SS_AXI_0/seg_an]
+connect_bd_net [get_bd_ports seg_cat_0] [get_bd_pins SS_AXI_0/seg_cat]
+regenerate_bd_layout
+report_ip_status -name ip_status 
+save_bd_design
+ipx::package_project -root_dir C:/Capstone/Aconitum_ip_repo/Seven_Seg_Controller -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false -archive_source_project true
+ipx::unload_core c:/Capstone/Aconitum_ip_repo/Seven_Seg_Controller/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory C:/Capstone/Aconitum_ip_repo/Seven_Seg_Controller c:/Capstone/Aconitum_ip_repo/Seven_Seg_Controller/component.xml
+current_project Seven_Seg_Control
+current_project tmp_edit_project
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+ipx::merge_project_changes files [ipx::current_core]
+ipx::add_bus_parameter ASSOCIATED_BUSIF [ipx::get_bus_interfaces axi_aclk -of_objects [ipx::current_core]]
+set_property value Seven_Seg_AXI [ipx::get_bus_parameters ASSOCIATED_BUSIF -of_objects [ipx::get_bus_interfaces axi_aclk -of_objects [ipx::current_core]]]
+ipx::associate_bus_interfaces -busif Seven_Seg_AXI -clock axi_aclk [ipx::current_core]
+ipx::associate_bus_interfaces -busif Seven_Seg_AXI -clock axi_aclk [ipx::current_core]
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core] -include
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+set_property  ip_repo_paths  {c:/Capstone/Aconitum_ip_repo/Seven_Seg_Controller c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/SS_AXI_1_0 c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/Seven_Seg_AXi_Interface_1_0 c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo} [current_project]
+update_ip_catalog
+ipx::edit_ip_in_project -upgrade true -name SS_AXI_v1_0_project -directory C:/Capstone/Modules_to_IP/Seven_seg_control/Seven_Seg_Control/Seven_Seg_Control.tmp/SS_AXI_v1_0_project c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/SS_AXI_1_0/component.xml
+update_compile_order -fileset sources_1
+ipx::merge_project_changes files [ipx::current_core]
+ipx::merge_project_changes hdl_parameters [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+set_property core_revision 3 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path c:/Capstone/Modules_to_IP/Seven_seg_control/ip_repo/SS_AXI_1_0
+report_ip_status -name ip_status 

@@ -1,0 +1,3 @@
+domain_path: C:\Capstone\IP_Test_WS\Low_Slack_Plat_3\export\Low_Slack_Plat_3\sw\standalone_microblaze_riscv_0
+app_src_dir: C:\Xilinx\Vitis\2024.1\data\embeddedsw\lib\sw_apps\hello_world
+template: hello_world
